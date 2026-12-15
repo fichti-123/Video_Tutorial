@@ -13,6 +13,6 @@ They show two contrasting impressions around the University of Graz and illustra
 Overall, the video aims to demonstrate the connection between physical space, individual perception and digital representation. 
 
 As part of the preparation of this video, I read an excerp from the article "Place: An Experiential Perspective" from the year 1975. 
-In the text it is written that ülaces are not only defined by their physical characteristics or geographical locations, but also by the personal experiences, emotions and perceptions people associate with them. 
+In the text it is written that places are not only defined by their physical characteristics or geographical locations, but also by the personal experiences, emotions and perceptions people associate with them. 
 In particular the sentence "Place is a center of meaning constructed by experience" highlights this assumption.
 Link: https://www.csun.edu/~rdavids/301fall08/301readings/Tuan_Place_an_Experiential_perspective.pdf
